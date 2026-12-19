@@ -1,6 +1,6 @@
 ---
 name: sigmaos-goldendict-maintenance
-description: Maintain SigmaOS-goldendict (system): SigmaOS integration for GoldenDict dictionary: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-goldendict (system): SigmaOS integration for GoldenDict dictionary: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-goldendict Maintenance & Parity Skill
