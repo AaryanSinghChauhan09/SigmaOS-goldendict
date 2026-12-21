@@ -4,7 +4,7 @@ SigmaOS integration for GoldenDict dictionary: package management, config deploy
 
 ## Overview
 
-`SigmaOS-goldendict` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-goldendict` — SigmaOS integration for GoldenDict dictionary: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 
