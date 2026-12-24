@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-goldendict (system, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-goldendict (system, Shell).
 ---
 
 # SigmaOS-goldendict — Debian & Linux Mint Parity Skill
