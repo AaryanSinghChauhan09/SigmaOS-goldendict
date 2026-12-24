@@ -1,10 +1,10 @@
 # SigmaOS-goldendict
 
-SigmaOS integration for GoldenDict dictionary: package management, config deployment, and CLI helpers.
+Integration for GoldenDict dictionary: package management, config deployment, and CLI helpers.
 
 ## Overview
 
-`SigmaOS-goldendict` — SigmaOS integration for GoldenDict dictionary: package management, config deployment, and CLI helpers. It follows the fleet-wide
+`SigmaOS-goldendict` — Integration for GoldenDict dictionary: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 

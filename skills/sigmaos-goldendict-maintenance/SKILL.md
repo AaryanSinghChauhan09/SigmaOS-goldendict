@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-goldendict` code, tests, manifests, o
 |-------|-------|
 | **Name** | `SigmaOS-goldendict` |
 | **Kebab** | `goldendict` |
-| **Description** | SigmaOS integration for GoldenDict dictionary: package management, config deployment, and CLI helpers. |
+| **Description** | Integration for GoldenDict dictionary: package management, config deployment, and CLI helpers. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |
